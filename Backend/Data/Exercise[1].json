@@ -1,0 +1,576 @@
+[
+  {
+    "name": "Plank",
+    "focus_area": "Core",
+    "type": "Core",
+    "muscles_targeted": [
+      "Rectus Abdominis",
+      "Transverse Abdominis",
+      "Obliques",
+      "Lower Back"
+    ],
+    "intensity": {
+      "High": { "sets": 4, "reps": 0, "duration": 60 },
+      "Moderate": { "sets": 3, "reps": 0, "duration": 45 },
+      "Low": { "sets": 3, "reps": 0, "duration": 30 }
+    },
+    "difficulty": "Beginner",
+    "equipment": [],
+    "location": ["Home", "Gym", "Outdoor"],
+    "instructions": "Hold a straight line from head to heels on your forearms and toes. Engage core and glutes, keeping hips level.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-hand-plank-side_GnZ2NZh.mp4"
+  },
+  {
+    "name": "Hanging Knee Raise",
+    "focus_area": "Core",
+    "type": "Core",
+    "muscles_targeted": ["Lower Abdominals", "Hip Flexors"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 15, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 12, "duration": 0 },
+      "Low": { "sets": 3, "reps": 10, "duration": 0 }
+    },
+    "difficulty": "Intermediate",
+    "equipment": ["Pull-Up Bar"],
+    "location": ["Gym", "Home"],
+    "instructions": "Hang from bar, lift legs to hip height or higher while keeping core tight, then lower under control.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-hanging-knee-raises-front.mp4"
+  },
+  {
+    "name": "Russian Twist",
+    "focus_area": "Core",
+    "type": "Core",
+    "muscles_targeted": ["Obliques", "Rectus Abdominis"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 40, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 30, "duration": 0 },
+      "Low": { "sets": 3, "reps": 20, "duration": 0 }
+    },
+    "difficulty": "Beginner",
+    "equipment": ["Medicine Ball"],
+    "location": ["Home", "Gym"],
+    "instructions": "Sit with torso at 45°, twist side to side touching floor beside hips. Keep core braced.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-Ball-russian-twist-front.mp4"
+  },
+
+  {
+    "name": "Barbell Bench Press",
+    "focus_area": "Upper Body",
+    "type": "Push",
+    "muscles_targeted": [
+      "Pectoralis Major",
+      "Anterior Deltoid",
+      "Triceps Brachii"
+    ],
+    "intensity": {
+      "High": { "sets": 5, "reps": 5, "duration": 0 },
+      "Moderate": { "sets": 4, "reps": 8, "duration": 0 },
+      "Low": { "sets": 3, "reps": 12, "duration": 0 }
+    },
+    "difficulty": "Intermediate",
+    "equipment": ["Barbell", "Flat Bench"],
+    "location": ["Gym", "Home"],
+    "instructions": "Lie flat on a bench, grip bar slightly wider than shoulders, lower to chest, and press up explosively.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-side_KciuhbB.mp4"
+  },
+  {
+    "name": "Incline Dumbbell Press",
+    "focus_area": "Upper Body",
+    "type": "Push",
+    "muscles_targeted": [
+      "Upper Pectoralis Major",
+      "Anterior Deltoid",
+      "Triceps Brachii"
+    ],
+    "intensity": {
+      "High": { "sets": 4, "reps": 8, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 10, "duration": 0 },
+      "Low": { "sets": 3, "reps": 12, "duration": 0 }
+    },
+    "difficulty": "Intermediate",
+    "equipment": ["Dumbbells", "Incline Bench"],
+    "location": ["Gym", "Home"],
+    "instructions": "Lie on incline bench, press dumbbells upward, keeping palms forward and arms fully extended at top.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-incline-bench-press-side_2HBfFN3.mp4"
+  },
+  {
+    "name": "Push-Ups",
+    "focus_area": "Upper Body",
+    "type": "Push",
+    "muscles_targeted": [
+      "Pectoralis Major",
+      "Anterior Deltoid",
+      "Triceps Brachii",
+      "Core"
+    ],
+    "intensity": {
+      "High": { "sets": 4, "reps": 25, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 20, "duration": 0 },
+      "Low": { "sets": 3, "reps": 15, "duration": 0 }
+    },
+    "difficulty": "Beginner",
+    "equipment": [],
+    "location": ["Home", "Gym", "Outdoor"],
+    "instructions": "Keep body straight, lower chest near the ground, and push back up while engaging core.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-push-up-front.mp4"
+  },
+
+  {
+    "name": "Pull-Up",
+    "focus_area": "Upper Body",
+    "type": "Pull",
+    "muscles_targeted": [
+      "Latissimus Dorsi",
+      "Biceps Brachii",
+      "Rhomboids",
+      "Trapezius"
+    ],
+    "intensity": {
+      "High": { "sets": 5, "reps": 10, "duration": 0 },
+      "Moderate": { "sets": 4, "reps": 8, "duration": 0 },
+      "Low": { "sets": 3, "reps": 6, "duration": 0 }
+    },
+    "difficulty": "Intermediate",
+    "equipment": ["Pull-Up Bar"],
+    "location": ["Gym", "Home", "Outdoor"],
+    "instructions": "Grip the bar overhand, pull your chin above it, lower slowly to full extension.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-pullup-front.mp4"
+  },
+  {
+    "name": "Barbell Bent-Over Row",
+    "focus_area": "Upper Body",
+    "type": "Pull",
+    "muscles_targeted": [
+      "Latissimus Dorsi",
+      "Rhomboids",
+      "Rear Deltoids",
+      "Erector Spinae"
+    ],
+    "intensity": {
+      "High": { "sets": 5, "reps": 6, "duration": 0 },
+      "Moderate": { "sets": 4, "reps": 8, "duration": 0 },
+      "Low": { "sets": 3, "reps": 10, "duration": 0 }
+    },
+    "difficulty": "Intermediate",
+    "equipment": ["Barbell"],
+    "location": ["Gym", "Home"],
+    "instructions": "Hinge forward at hips, pull bar toward midsection keeping back straight, lower under control.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bent-over-row-front.mp4"
+  },
+  {
+    "name": "Seated Cable Row",
+    "focus_area": "Upper Body",
+    "type": "Pull",
+    "muscles_targeted": ["Latissimus Dorsi", "Rhomboids", "Biceps Brachii"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 10, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 12, "duration": 0 },
+      "Low": { "sets": 3, "reps": 15, "duration": 0 }
+    },
+    "difficulty": "Beginner",
+    "equipment": ["Cable Machine"],
+    "location": ["Gym"],
+    "instructions": "Sit at cable row station, pull handle to abdomen, squeezing shoulder blades together.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-seated-cable-row-front.mp4"
+  },
+
+  {
+    "name": "Tricep Dips",
+    "focus_area": "Upper Body",
+    "type": "Push",
+    "muscles_targeted": [
+      "Triceps Brachii",
+      "Anterior Deltoid",
+      "Pectoralis Minor"
+    ],
+    "intensity": {
+      "High": { "sets": 4, "reps": 12, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 10, "duration": 0 },
+      "Low": { "sets": 2, "reps": 8, "duration": 0 }
+    },
+    "difficulty": "Intermediate",
+    "equipment": ["Dip Bars", "Bench"],
+    "location": ["Gym", "Home"],
+    "instructions": "Lower body until elbows are at 90°, then extend arms fully to push up.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bench-dips-side.mp4"
+  },
+  {
+    "name": "Close-Grip Bench Press",
+    "focus_area": "Upper Body",
+    "type": "Push",
+    "muscles_targeted": [
+      "Triceps Brachii",
+      "Pectoralis Major",
+      "Anterior Deltoid"
+    ],
+    "intensity": {
+      "High": { "sets": 5, "reps": 5, "duration": 0 },
+      "Moderate": { "sets": 4, "reps": 8, "duration": 0 },
+      "Low": { "sets": 3, "reps": 10, "duration": 0 }
+    },
+    "difficulty": "Intermediate",
+    "equipment": ["Barbell", "Flat Bench"],
+    "location": ["Gym"],
+    "instructions": "Grip barbell with hands shoulder-width apart, lower to chest, and press upward.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-close-grip-bench-press-front.mp4"
+  },
+  {
+    "name": "Overhead Dumbbell Extension",
+    "focus_area": "Upper Body",
+    "type": "Push",
+    "muscles_targeted": ["Triceps Brachii"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 8, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 10, "duration": 0 },
+      "Low": { "sets": 3, "reps": 12, "duration": 0 }
+    },
+    "difficulty": "Beginner",
+    "equipment": ["Dumbbell"],
+    "location": ["Gym", "Home"],
+    "instructions": "Hold dumbbell overhead with both hands, lower behind head, and extend arms to starting position.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-skullcrusher-side_bgn7Uzz.mp4"
+  },
+
+  {
+    "name": "Overhead Dumbbell Press",
+    "focus_area": "Upper Body",
+    "type": "Push",
+    "muscles_targeted": ["Deltoids", "Triceps", "Trapezius"],
+    "intensity": {
+      "High": { "sets": 5, "reps": 6, "duration": 0 },
+      "Moderate": { "sets": 4, "reps": 8, "duration": 0 },
+      "Low": { "sets": 3, "reps": 12, "duration": 0 }
+    },
+    "difficulty": "Intermediate",
+    "equipment": ["Dumbbells"],
+    "location": ["Gym", "Home"],
+    "instructions": "Press dumbbells overhead while seated or standing, lower with control.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-seated-overhead-press-front.mp4"
+  },
+  {
+    "name": "Lateral Raise",
+    "focus_area": "Upper Body",
+    "type": "Push",
+    "muscles_targeted": ["Lateral Deltoid"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 12, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 15, "duration": 0 },
+      "Low": { "sets": 3, "reps": 20, "duration": 0 }
+    },
+    "difficulty": "Beginner",
+    "equipment": ["Dumbbells"],
+    "location": ["Gym", "Home"],
+    "instructions": "Raise dumbbells to the side until shoulder height, pause, and lower slowly.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-lateral-raise-front.mp4"
+  },
+  {
+    "name": "Arnold Press",
+    "focus_area": "Upper Body",
+    "type": "Push",
+    "muscles_targeted": ["Deltoids", "Triceps", "Trapezius"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 8, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 10, "duration": 0 },
+      "Low": { "sets": 3, "reps": 12, "duration": 0 }
+    },
+    "difficulty": "Intermediate",
+    "equipment": ["Dumbbells"],
+    "location": ["Gym", "Home"],
+    "instructions": "Start with palms facing you, rotate wrists outward as you press overhead, then reverse on the way down.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-arnold-press-front.mp4"
+  },
+
+  {
+    "name": "Barbell Curl",
+    "focus_area": "Upper Body",
+    "type": "Pull",
+    "muscles_targeted": ["Biceps Brachii", "Brachialis", "Forearms"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 6, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 10, "duration": 0 },
+      "Low": { "sets": 3, "reps": 12, "duration": 0 }
+    },
+    "difficulty": "Beginner",
+    "equipment": ["Barbell"],
+    "location": ["Gym", "Home"],
+    "instructions": "Stand upright, curl bar to shoulder height, and lower slowly.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-curl-side.mp4"
+  },
+  {
+    "name": "Hammer Curl",
+    "focus_area": "Upper Body",
+    "type": "Pull",
+    "muscles_targeted": ["Biceps Brachii", "Brachioradialis", "Forearms"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 8, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 10, "duration": 0 },
+      "Low": { "sets": 3, "reps": 12, "duration": 0 }
+    },
+    "difficulty": "Beginner",
+    "equipment": ["Dumbbells"],
+    "location": ["Gym", "Home"],
+    "instructions": "Hold dumbbells with neutral grip, curl to shoulders keeping elbows close to sides.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-hammer-curl-front.mp4"
+  },
+  {
+    "name": "Concentration Curl",
+    "focus_area": "Upper Body",
+    "type": "Pull",
+    "muscles_targeted": ["Biceps Brachii"],
+    "intensity": {
+      "High": { "sets": 3, "reps": 10, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 12, "duration": 0 },
+      "Low": { "sets": 3, "reps": 15, "duration": 0 }
+    },
+    "difficulty": "Intermediate",
+    "equipment": ["Dumbbell"],
+    "location": ["Gym", "Home"],
+    "instructions": "Sit and brace elbow on inner thigh, curl dumbbell up focusing on squeeze.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-concentration-curl-front.mp4"
+  },
+
+  {
+    "name": "Wrist Curl",
+    "focus_area": "Upper Body",
+    "type": "Pull",
+    "muscles_targeted": ["Forearm Flexors"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 15, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 12, "duration": 0 },
+      "Low": { "sets": 2, "reps": 10, "duration": 0 }
+    },
+    "difficulty": "Beginner",
+    "equipment": ["Barbell"],
+    "location": ["Gym", "Home"],
+    "instructions": "Sit, forearms on thighs, curl wrists up, lower slowly.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-wrist-curl-front.mp4"
+  },
+  {
+    "name": "Reverse Wrist Curl",
+    "focus_area": "Upper Body",
+    "type": "Pull",
+    "muscles_targeted": ["Forearm Extensors"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 15, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 12, "duration": 0 },
+      "Low": { "sets": 3, "reps": 10, "duration": 0 }
+    },
+    "difficulty": "Beginner",
+    "equipment": ["Barbell"],
+    "location": ["Gym", "Home"],
+    "instructions": "Hold barbell overhand, extend wrists upward, then lower slowly.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-reverse-curl-front.mp4"
+  },
+  {
+    "name": "Farmer's Carry",
+    "focus_area": "Upper Body",
+    "type": "Pull",
+    "muscles_targeted": ["Forearms", "Trapezius", "Core"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 0, "duration": 60 },
+      "Moderate": { "sets": 3, "reps": 0, "duration": 45 },
+      "Low": { "sets": 3, "reps": 0, "duration": 30 }
+    },
+    "difficulty": "Intermediate",
+    "equipment": ["Dumbbells", "Kettlebells"],
+    "location": ["Gym", "Outdoor"],
+    "instructions": "Hold heavy weights at sides, walk upright maintaining grip and posture.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-farmers-carry-side.mp4"
+  },
+
+  {
+    "name": "Barbell Back Squat",
+    "focus_area": "Lower Body",
+    "type": "Legs",
+    "muscles_targeted": ["Quadriceps", "Glutes", "Hamstrings", "Core"],
+    "intensity": {
+      "High": { "sets": 5, "reps": 5, "duration": 0 },
+      "Moderate": { "sets": 4, "reps": 8, "duration": 0 },
+      "Low": { "sets": 3, "reps": 10, "duration": 0 }
+    },
+    "difficulty": "Intermediate",
+    "equipment": ["Barbell", "Squat Rack"],
+    "location": ["Gym", "Home"],
+    "instructions": "Stand shoulder-width apart, lower hips until thighs parallel to ground, drive back up through heels.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-squat-front.mp4"
+  },
+  {
+    "name": "Dumbell Full Rack Squat",
+    "focus_area": "Lower Body",
+    "type": "Legs",
+    "muscles_targeted": ["Quadriceps", "Core", "Glutes"],
+    "intensity": {
+      "High": { "sets": 5, "reps": 5, "duration": 0 },
+      "Moderate": { "sets": 4, "reps": 8, "duration": 0 },
+      "Low": { "sets": 3, "reps": 10, "duration": 0 }
+    },
+    "difficulty": "Advanced",
+    "equipment": ["Dumbbells"],
+    "location": ["Gym"],
+    "instructions": "Hold dumbbells in the front-rack position at shoulder level, keep chest up, squat down to depth while maintaining an upright torso, then drive back up through the heels.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-front-rack-squat-side.mp4"
+  },
+  {
+    "name": "Walking Lunges",
+    "focus_area": "Lower Body",
+    "type": "Legs",
+    "muscles_targeted": ["Quadriceps", "Glutes", "Hamstrings"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 24, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 20, "duration": 0 },
+      "Low": { "sets": 3, "reps": 16, "duration": 0 }
+    },
+    "difficulty": "Intermediate",
+    "equipment": ["Dumbbells"],
+    "location": ["Gym", "Home", "Outdoor"],
+    "instructions": "Step forward into a lunge, lower back knee near ground, push through front heel to continue walking forward.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Recovery-lunge-walking-front.mp4"
+  },
+
+  {
+    "name": "Romanian Deadlift",
+    "focus_area": "Lower Body",
+    "type": "Legs",
+    "muscles_targeted": ["Hamstrings", "Glutes", "Lower Back"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 6, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 8, "duration": 0 },
+      "Low": { "sets": 3, "reps": 10, "duration": 0 }
+    },
+    "difficulty": "Intermediate",
+    "equipment": ["Barbell", "Dumbbells"],
+    "location": ["Gym", "Home"],
+    "instructions": "Hinge at hips keeping a soft knee bend, lower bar to mid-shin, contract glutes and hamstrings to return upright.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-romanian-deadlift-front.mp4"
+  },
+  {
+    "name": "Machine Seated Leg Curl",
+    "focus_area": "Lower Body",
+    "type": "Legs",
+    "muscles_targeted": ["Hamstrings"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 10, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 12, "duration": 0 },
+      "Low": { "sets": 3, "reps": 15, "duration": 0 }
+    },
+    "difficulty": "Beginner",
+    "equipment": ["Seated Leg Curl Machine"],
+    "location": ["Gym"],
+    "instructions": "Sit upright on a seated leg curl machine with the pad resting against your lower legs. Curl heels toward your glutes, squeeze the hamstrings, then lower back under control.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Machine-machine-seated-leg-curl-front.mp4"
+  },
+  {
+    "name": "Glute-Ham Raise",
+    "focus_area": "Lower Body",
+    "type": "Legs",
+    "muscles_targeted": ["Hamstrings", "Glutes", "Erector Spinae"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 8, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 10, "duration": 0 },
+      "Low": { "sets": 3, "reps": 12, "duration": 0 }
+    },
+    "difficulty": "Advanced",
+    "equipment": ["GHD Machine"],
+    "location": ["Gym"],
+    "instructions": "From kneeling position on GHD, lower torso forward until parallel, contract hamstrings to lift torso back upright.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-glute-ham-raise-side.mp4"
+  },
+
+  {
+    "name": "Barbell Hip Thrust",
+    "focus_area": "Lower Body",
+    "type": "Legs",
+    "muscles_targeted": ["Gluteus Maximus", "Hamstrings", "Core"],
+    "intensity": {
+      "High": { "sets": 5, "reps": 10, "duration": 0 },
+      "Moderate": { "sets": 4, "reps": 12, "duration": 0 },
+      "Low": { "sets": 3, "reps": 15, "duration": 0 }
+    },
+    "difficulty": "Intermediate",
+    "equipment": ["Barbell", "Bench", "Pad"],
+    "location": ["Gym", "Home"],
+    "instructions": "Rest upper back on bench, barbell over hips, lift hips to full extension squeezing glutes at top.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-hip-thrust-side.mp4"
+  },
+  {
+    "name": "Cable Kickback",
+    "focus_area": "Lower Body",
+    "type": "Legs",
+    "muscles_targeted": ["Gluteus Maximus", "Hamstrings"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 15, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 12, "duration": 0 },
+      "Low": { "sets": 3, "reps": 10, "duration": 0 }
+    },
+    "difficulty": "Beginner",
+    "equipment": ["Cable Machine", "Ankle Strap"],
+    "location": ["Gym"],
+    "instructions": "Attach cable to ankle, extend leg backward keeping slight bend, squeeze glutes and return slowly.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-standing-kickback-front.mp4"
+  },
+  {
+    "name": "Step-Up",
+    "focus_area": "Lower Body",
+    "type": "Legs",
+    "muscles_targeted": ["Glutes", "Quadriceps", "Hamstrings"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 20, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 16, "duration": 0 },
+      "Low": { "sets": 3, "reps": 12, "duration": 0 }
+    },
+    "difficulty": "Beginner",
+    "equipment": ["Bench", "Dumbbells"],
+    "location": ["Gym", "Home"],
+    "instructions": "Step onto bench with one leg, press through heel to stand tall, then step down slowly.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-front-rack-step-up-side.mp4"
+  },
+
+  {
+    "name": "Standing Calf Raise",
+    "focus_area": "Lower Body",
+    "type": "Legs",
+    "muscles_targeted": ["Gastrocnemius", "Soleus"],
+    "intensity": {
+      "High": { "sets": 5, "reps": 20, "duration": 0 },
+      "Moderate": { "sets": 4, "reps": 15, "duration": 0 },
+      "Low": { "sets": 3, "reps": 12, "duration": 0 }
+    },
+    "difficulty": "Beginner",
+    "equipment": ["Bodyweight", "Dumbbells"],
+    "location": ["Gym", "Home", "Outdoor"],
+    "instructions": "Rise onto balls of feet, pause at top, then lower heels below level for full stretch.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-calf-raises-front.mp4"
+  },
+  {
+    "name": "Seated Calf Raise",
+    "focus_area": "Lower Body",
+    "type": "Legs",
+    "muscles_targeted": ["Soleus"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 20, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 15, "duration": 0 },
+      "Low": { "sets": 3, "reps": 12, "duration": 0 }
+    },
+    "difficulty": "Beginner",
+    "equipment": ["Seated Calf Raise Machine", "Barbell"],
+    "location": ["Gym", "Home"],
+    "instructions": "Sit with weight over knees, raise heels as high as possible, lower under control.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-seated-calf-raise-side.mp4"
+  },
+  {
+    "name": "Donkey Calf Raise",
+    "focus_area": "Lower Body",
+    "type": "Legs",
+    "muscles_targeted": ["Gastrocnemius"],
+    "intensity": {
+      "High": { "sets": 4, "reps": 20, "duration": 0 },
+      "Moderate": { "sets": 3, "reps": 15, "duration": 0 },
+      "Low": { "sets": 3, "reps": 12, "duration": 0 }
+    },
+    "difficulty": "Intermediate",
+    "equipment": ["Donkey Calf Machine", "Bodyweight"],
+    "location": ["Gym"],
+    "instructions": "Bend forward at hips with weight on lower back, rise onto toes, squeeze calves, and lower slowly.",
+    "video_url": "https://media.musclewiki.com/media/uploads/videos/branded/male-Machine-machine-donkey-calf-raise-front.mp4"
+  }
+]
